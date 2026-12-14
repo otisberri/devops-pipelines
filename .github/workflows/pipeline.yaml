@@ -23,9 +23,9 @@ jobs:
               run: npm ci
 
             - name: Start app
-              run: npm start
+              run: npm run start
 
             - name: Test app
-              run: test
+              run: npm run test
 
             
